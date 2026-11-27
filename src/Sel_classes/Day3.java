@@ -8,6 +8,8 @@ public class Day3 {
     static void main(String[] args) {
         WebDriver driver=new ChromeDriver();
         driver.get("https://demowebshop.tricentis.com/register");
+        System.out.println(driver.getTitle());
+        System.out.println(driver.getCurrentUrl());
         driver.manage().window().maximize();
         WebElement mr = driver.findElement(By.id("gender-male"));
         mr.click();
